@@ -1,0 +1,48 @@
+.s {
+  border: 15px solid #ff0000;
+  margin: 50px;
+  display: block;
+  width: 200px;
+  height: 200px;
+  padding: 50px;
+  margin-top: 20px;
+  border-radius: 50%;
+  text-align: center;
+  background-color: black;
+  color: white;
+}
+
+.q1 {
+  margin-top: -50px;
+  margin-bottom: 10px;
+}
+.q3 {
+  margin-top: -50px;
+  margin-bottom: 510x;
+}
+
+.ss {
+  border: 15px solid red;
+  display: block;
+  width: 50px;
+  height: 50px;
+  padding: 60px;
+  border-radius: 50%;
+  background-color: white;
+  color: #000;
+}
+
+.sss {
+  border: 15px solid red;
+  border-radius: 50%;
+  width: 30px;
+  height: 60%;
+  display: block;
+  padding-top: -50px;
+  padding-left: 0px;
+  font-family: serif;
+  background-color: black;
+  color: white;
+  font-size: 30px;
+}
+
